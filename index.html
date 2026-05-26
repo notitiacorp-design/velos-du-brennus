@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Les Vélos du Brennus — Location de vélos électriques à Béziers</title>
+<meta name="description" content="Location de vélos électriques à Béziers, au départ de la Rampe du Coche d'Eau. Découvrez le Canal du Midi, les 9 écluses de Fonseranes et les vignobles biterrois."/>
+<style>
+:root{--sand:#f5efe6;--clay:#d9a57b;--green:#3a5f45;--deep:#1b2e20;--white:#fff;--text:#2a2a2a;--muted:#6b6b6b}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,sans-serif;color:var(--text);background:var(--sand);line-height:1.6}
+a{color:var(--deep);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto;display:block}
+section{padding:5rem 1.25rem}
+h1,h2,h3{font-weight:700;line-height:1.2;margin-bottom:.5rem}
+h1{font-size:clamp(2rem,5vw,3.5rem)}
+h2{font-size:clamp(1.5rem,4vw,2.5rem)}
+h3{font-size:1.25rem}
+p{color:var(--muted)}
+.container{max-width:75rem;margin:0 auto;width:100%}
+.btn{display:inline-block;padding:.875rem 2rem;background:var(--deep);color:var(--white);border-radius:50px;font-weight:600;letter-spacing:.02em;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--green)}
+.hero{padding:0;position:relative;overflow:hidden;background:var(--deep);min-height:90vh;display:flex;align-items:center;justify-content:center;text-align:center}
+.hero-bg{position:absolute;inset:0;opacity:.35}
+.hero-bg img{width:100%;height:100%;object-fit:cover}
+.hero-content{position:relative;z-index:1;color:var(--white);max-width:45rem;padding:0 1.25rem}
+.hero-content h1{color:var(--white);margin-bottom:1rem}
+.hero-content p{color:rgba(255,255,255,.85);font-size:1.25rem;margin-bottom:2rem}
+.hero-content .btn{background:var(--white);color:var(--deep)}
+.hero-content .btn:hover{background:var(--clay);color:var(--white)}
+nav{position:sticky;top:0;z-index:100;background:var(--white);box-shadow:0 2px 1rem rgba(0,0,0,.08)}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem;max-width:75rem;margin:0 auto}
+.nav-logo{font-weight:800;font-size:1.125rem;color:var(--deep)}
+.nav-links{display:flex;gap:1.5rem}
+.nav-links a{font-size:.875rem;font-weight:500}
+@media(max-width:768px){.nav-links{display:none}}
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
+.card{background:var(--white);border-radius:1rem;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.06);transition:transform .2s}
+.card:hover{transform:translateY(-6px)}
+.card img{width:100%;height:12rem;object-fit:cover}
+.card-body{padding:1.5rem}
+.card-body h3{color:var(--deep)}
+.card-body p{font-size:.9rem}
+.card-meta{display:flex;gap:.75rem;margin-top:.75rem;font-size:.8rem;color:var(--muted)}
+.tag{background:var(--green);color:var(--white);padding:.25rem .75rem;border-radius:99px;font-size:.75rem;font-weight:500}
+.pricing-card{background:var(--white);border-radius:1rem;padding:2rem 1.5rem;text-align:center;box-shadow:0 4px 20px rgba(0,0,0,.06);border-top:4px solid var(--clay)}
+.pricing-card .price{font-size:2.5rem;font-weight:800;color:var(--deep);margin:.5rem 0}
+.pricing-card .period{color:var(--muted);font-size:.875rem}
+.pricing-card ul{list-style:none;margin:1.5rem 0;text-align:left}
+.pricing-card li{padding:.5rem 0;border-bottom:1px solid var(--sand);font-size:.9rem}
+.pricing-card li:last-child{border:none}
+.pricing-card .featured{background:var(--deep);color:var(--white)}
+.pricing-card .featured .price{color:var(--clay)}
+.pricing-card .featured h3{color:var(--white)}
+.pricing-card .featured p{color:rgba(255,255,255,.7)}
+.pricing-card .featured li{border-color:rgba(255,255,255,.1)}
+.pricing-card .featured .btn{background:var(--white);color:var(--deep)}
+.info-block{background:var(--white);border-radius:1rem;padding:1.5rem;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.info-block h3{font-size:.875rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:.75rem}
+.info-block p{font-size:1.125rem;color:var(--deep)}
+footer{background:var(--deep);color:rgba(255,255,255,.7);padding:3rem 1.25rem;text-align:center}
+footer a{color:var(--clay)}
+.footer-links{display:flex;justify-content:center;gap:1.5rem;margin-top:1.5rem;flex-wrap:wrap}
+.floating-bar{position:fixed;bottom:1.25rem;left:50%;transform:translateX(-50%);background:var(--deep);color:var(--white);padding:.75rem 1.5rem;border-radius:50px;display:flex;align-items:center;gap:1rem;font-size:.875rem;z-index:999;box-shadow:0 4px 20px rgba(0,0,0,.25)}
+.floating-bar a{color:var(--clay);font-weight:700}
+@media(max-width:600px){section{padding:3rem 1rem}.hero-bg{opacity:.25}.floating-bar{bottom:.75rem;flex-direction:column;text-align:center;padding:1rem;width:90%}}
+</style></head>
+<body>
+<nav><div class="nav-inner"><a href="#" class="nav-logo">Les Vélos du Brennus</a><div class="nav-links"><a href="#velos">Vélos</a><a href="#parcours">Parcours</a><a href="#tarifs">Tarifs</a><a href="#infos">Infos</a></div></div></nav>
+
+<section class="hero"><div class="hero-bg"><img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1920&q=80" alt="Canal du Midi à Béziers"/></div><div class="hero-content"><p>Location de vélos électriques — Béziers, Canal du Midi</p><h1>La liberté, à deux roues</h1><p>Partez découvrir le Canal du Midi, les 9 écluses de Fonseranes et les vignobles biterrois à votre rythme. Simple. Nature. Inoubliable.</p><a href="tel:+33646487467" class="btn">Réserver maintenant</a></div></section>
+
+<section id="velos" class="container"><p style="text-align:center;max-width:40rem;margin:0 auto 3rem">Mathilde & Franck vous accueillent à la Rampe du Coche d'Eau pour vous confier le vélo adapté à votre balade.</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1571068316344-75bc76f778f7?w=800&q=80" alt="Vélo électrique"/><div class="card-body"><h3>VAE</h3><p>Malgré son assistance électrique, il reste exigeant et plaisir pur. Idéal pour les dénivelés du canal et les balades de plusieurs heures sans effort.</p><span class="tag">Assistance électrique</span></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=800&q=80" alt="Vélo classique"/><div class="card-body"><h3>Vélo Classique</h3><p>Pour les puristes et les petites distances. Léger, silencieux, parfait pour une balade tranquille le long du canal ou dans les ruelles de Béziers.</p><span class="tag">Manuel</span></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1617123661309-349f3d9b9d84?w=800&q=80" alt="Accessoires vélos"/><div class="card-body"><h3>Accessoires</h3><p>Casques, sacoches de transport, sièges enfants — tout le nécessaire pour rouler en toute sécurité et confort.</p><span class="tag">Option</span></div></div>
+</div>
+</section>
+<section id="parcours" class="container"><p style="text-align:center;max-width:40rem;margin:0 auto 3rem">Trois idées de balades, selon le temps et l'envie. Mathilde et Franck vous conseillent au moment du départ.</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1569420938947-6db9d84cb7c1?w=800&q=80" alt="9 écluses Fonseranes"/><div class="card-body"><h3>Les 9 Écluses de Fonseranes</h3><p>Le classique. Départ de la Rampe du Coche d'Eau, descente le long du Canal du Midi jusqu'à l'ouvrage le plus célèbre de Riquet. Un chef-d'œuvre d'ingénierie au bord de l'eau.</p><div class="card-meta"><span>2-3h</span><span>8 km</span><span>Famille</span></div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1589576184503-5b902725e4e9?w=800&q=80" alt="Vignobles biterrois"/><div class="card-body"><h3>Balade Vignobles & Canal</h3><p>Une demi-journée entre canal et coteaux. Traversez les vignobles typiques du Languedoc, passez par Colombiers, retour par les chemins de halage. Pause œnologie possible.</p><div class="card-meta"><span>3-4h</span><span>20 km</span><span>Ïnologie</span></div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1542209842-0c56f8c15974?w=800&q=80" alt="Canal du Midi bord de l'eau"/><div class="card-body"><h3>Journée Complète — Du Canal à la Mer</h3><p>La grande boucle. VAE recommandée. Canal du Midi, Béziers, puis direction le Cap d'Agde. Plage, pause déjeuner en bord de mer, retour avant le coucher de soleil.</p><div class="card-meta"><span>5-7h</span><span>40 km</span><span>Aventure</span></div></div></div>
+</div>
+</section>
+<section id="tarifs" style="background:var(--white)"><div class="container"><p style="text-align:center;max-width:40rem;margin:0 auto 3rem">Transparence totale. Pas de surprise — le prix affiché est le prix payé.</p>
+<div class="grid">
+<div class="pricing-card"><span class="tag">Populaire</span><h3>Demi-journée</h3><p class="period">4 heures</p><div class="price">25€</div><ul><li>VAE ou vélo classique au choix</li><li>Casque inclus</li><li>Carte des parcours</li><li>Conseils de départ</li></ul><a href="tel:+33646487467" class="btn">Réserver</a></div>
+<div class="pricing-card featured"><span class="tag">Meilleure offre</span><h3>Journée</h3><p class="period">8 heures</p><div class="price">39€</div><ul><li>VAE ou vélo classique</li><li>Casque + sacoches inclus</li><li>Carte détaillée + GPS</li><li>Retour flexible dans la journée</li></ul><a href="tel:+33646487467" class="btn">Réserver</a></div>
+<div class="pricing-card"><span class="tag">Week-end</span><h3>Week-end</h3><p class="period">48 heures</p><div class="price">72€</div><ul><li>VAE recommandé</li><li>Kit complet inclus</li><li>Siège enfant gratuit</li><li>Conseils Mathilde & Franck</li></ul><a href="tel:+33646487467" class="btn">Réserver</a></div>
+</div>
+<p style="text-align:center;margin-top:2rem;color:var(--muted);font-size:.875rem">Accessoires : Casque (gratuit) · Sacoches (5€) · Siège enfant (8€) · Panier (3€)</p></div></section>
+<section id="infos" class="container"><p style="text-align:center;max-width:40rem;margin:0 auto 3rem">On est là, à la Rampe du Coche d'Eau, au cœur de Béziers, aux portes du Canal du Midi. Venez nous voir, on vous attend.</p>
+<div class="grid">
+<div class="info-block"><h3>Adresse</h3><p>Rampe du Coche d'Eau<br/>34500 Béziers</p></div>
+<div class="info-block"><h3>Téléphone</h3><p>06 46 48 74 67</p></div>
+<div class="info-block"><h3>Horaires (saison)</h3><p>Mars à octobre<br/>Lun-Dim : 9h00 - 19h00</p></div>
+</div>
+<div style="margin-top:2rem;border-radius:1rem;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.08)"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2900.6794064574366!2d3.2169!3d43.3419!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12ba95e2d6e1d5d5%3A0x123456789abcdef!2sRampe%20du%20Coche%20d%27Eau%2C%2034500%20B%C3%A9ziers%2C%20France!5e0!3m2!1sfr!2sfr!4v1716738000000" width="100%" height="280" style="border:0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+</section>
+
+<footer><h2>Les Vélos du Brennus</h2><p>Mathilde & Franck — Location de vélos électriques à Béziers</p><div class="footer-links"><a href="https://maps.google.com/?q=Rampe+du+Coche+d%27Eau+Beziers" target="_blank">Google Maps</a><a href="tel:+33646487467">06 46 48 74 67</a><a href="#velos">Vélos</a><a href="#tarifs">Tarifs</a></div><p style="margin-top:2rem;font-size:.8rem;color:rgba(255,255,255,.4)">© 2026 Les Vélos du Brennus — Béziers, Occitanie</p></footer>
+
+<div class="floating-bar"><small>Réservation conseillée</small><a href="tel:+33646487467">06 46 48 74 67</a></div>
+
+</body>
+</html>
